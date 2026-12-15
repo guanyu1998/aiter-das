@@ -1114,6 +1114,7 @@ def get_args_of_build(
                         "blob_gen_cmd": single_ops["blob_gen_cmd"],
                         "verbose": single_ops["verbose"],
                         "hipify": single_ops["hipify"],
+                        "prefer_hipcc": single_ops["prefer_hipcc"],
                         "skip_if": single_ops.get("skip_if", False),
                     }
                     for k in d_all_ops.keys():

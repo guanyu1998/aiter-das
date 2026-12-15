@@ -163,6 +163,7 @@ if IS_ROCM:
                 is_standalone=False,
                 torch_exclude=False,
                 hipify=one_opt_args["hipify"],
+                prefer_hipcc=one_opt_args["prefer_hipcc"],
             )
 
             if PREBUILD_LOG_PROGRESS:
